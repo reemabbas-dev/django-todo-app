@@ -2,6 +2,9 @@
 
 A clean, responsive task management web application built with **Python** and **Django**. This project demonstrates core backend development concepts, including full **CRUD** (Create, Read, Update, Delete) functionality, database modeling, and dynamic template rendering.
 
+## Screenshot
+<img width="1271" height="778" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/1a9f06e0-191f-4292-ad17-03e4ac425777" />
+
 ## Features
 - **Create Tasks:** Quickly add new tasks through a clean input form.
 - **View & Track Tasks:** Display all active and completed tasks in an organized card layout, with visual strikethrough indicators for completed items.
